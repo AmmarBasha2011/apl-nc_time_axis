@@ -1,20 +1,20 @@
 {
-  "name": "nc_time_axis",
-  "package": "nc-time-axis",
-  "version": "1.0.0",
-  "title": "مكتبة nc_time_axis — مكتبة nc_time_axis للغة APL للغة APL",
-  "description": "مكتبة nc_time_axis للغة APL. كلمات عربية للغة APL تلف حزمة nc_time_axis.",
-  "entry": "nc_time_axis_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nc-time-axis"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nc_time_axis"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nc_time_axis"
+ "name": "nc_time_axis",
+ "package": "nc-time-axis",
+ "version": "1.0.0",
+ "title": "مكتبة nc_time_axis للغة APL",
+ "description": "مكتبة nc_time_axis للغة APL. كلمات عربية للغة APL تلف حزمة nc_time_axis.",
+ "entry": "nc_time_axis_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nc-time-axis"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nc_time_axis"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nc_time_axis"
 }
